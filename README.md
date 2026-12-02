@@ -175,3 +175,4 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [yaabed.com](https://yaabed.com/)
 - [Yuvraj's CS Blog](http://blog.yuvv.xyz/) [RSS](https://blog.yuvv.xyz/rss.xml)
 - [Zell Liew](https://zellwk.com/blog/)
+- [Eric Notes](https://blog.autoset.org/en/) [[RSS](https://blog.autoset.org/en/rss.xml)]
