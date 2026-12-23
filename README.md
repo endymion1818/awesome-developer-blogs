@@ -36,6 +36,7 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [50linesofco.de](http://50linesofco.de/) [[RSS](http://50linesofco.de/rss.xml)]
 - [Dan Abramov](https://khairold.com/)[[RSS](https://khairold.com/rss.xml)]
 - [Adam Whitehouse](https://awhitehouse104.github.io/)
+- [Ahmed Saad](https://ahmedevsaad.com/en/blog/) [[RSS](https://ahmedevsaad.com/en/feed/)]
 - [alanhogan.com/blog](https://alanhogan.com/blog)
 - [a11ywithlindsey.com](https://a11ywithlindsey.com)
 - [All In the Head - Ponderings and Code By Drew McLellan](http://allinthehead.com/) [[RSS](https://allinthehead.com/retro/rss)]
