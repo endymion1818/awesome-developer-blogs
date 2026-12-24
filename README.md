@@ -136,6 +136,7 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [Oleg Timoshin](https://timoshinoleg-eng.github.io/blog/) [[RSS](https://timoshinoleg-eng.github.io/blog/feed.xml)]
 - [paulmcbride.net](https://paulmcbride.net)
 - [Paul Robert Lloyd](https://paulrobertlloyd.com/)
+- [Perrin Yong](https://perrinyong.com/en/) [[RSS](https://perrinyong.com/en/atom.xml)]
 - [philna.sh](https://philna.sh/)[[RSS](https://philna.sh/feed.xml)]
 - [qubyte.codes](https://qubyte.codes/) [[RSS](https://qubyte.codes/atom.xml)]
 - [Quirksmode](https://www.quirksmode.org)
