@@ -38,6 +38,7 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [Adam Whitehouse](https://awhitehouse104.github.io/)
 - [alanhogan.com/blog](https://alanhogan.com/blog)
 - [a11ywithlindsey.com](https://a11ywithlindsey.com)
+- [Alook Engineering Blog](https://alook.ai/blog/google-jules-alternatives) - Local-first multi-agent collaboration, Claude Code/Codex/OpenCode workflows, and open-source team tooling
 - [All In the Head - Ponderings and Code By Drew McLellan](http://allinthehead.com/) [[RSS](https://allinthehead.com/retro/rss)]
 - [All about coding - mainly about programming in Ruby](https://allaboutcoding.ghinda.com) [[RSS](https://allinthehead.com/retro/rss)]
 - [adactio.com](https://adactio.com)
