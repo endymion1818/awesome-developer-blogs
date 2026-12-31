@@ -63,6 +63,7 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [chrisruppel.com](https://chrisruppel.com/)
 - [Christian Heilmann](https://christianheilmann.com/)
 - [codewithhugo.com](https://codewithhugo.com/) [[RSS](https://codewithhugo.com/index.xml)]
+- [Coding with Agents](https://codingwithagents.io/) [[RSS](https://codingwithagents.io/feed.xml)]
 - [David Crawshaw](https://crawshaw.io/)
 - [crgeary.com](https://www.crgeary.com/)
 - [davidosomething.com](https://davidosomething.com/) [[RSS](https://davidosomething.com/rss.xml)]
