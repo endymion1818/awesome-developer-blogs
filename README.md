@@ -62,6 +62,7 @@ Want a decent RSS reader? I use [NetNewsWire](https://netnewswire.com)
 - [chenhuijing.com](https://www.chenhuijing.com/) [[RSS](https://www.chenhuijing.com/feed.xml)]
 - [chrisruppel.com](https://chrisruppel.com/)
 - [Christian Heilmann](https://christianheilmann.com/)
+- [coderpan (Zenn — macOS & Swift Engineering)](https://zenn.dev/coderpan) [[RSS](https://zenn.dev/coderpan/feed)]
 - [codewithhugo.com](https://codewithhugo.com/) [[RSS](https://codewithhugo.com/index.xml)]
 - [David Crawshaw](https://crawshaw.io/)
 - [crgeary.com](https://www.crgeary.com/)
